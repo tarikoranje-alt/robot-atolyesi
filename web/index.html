@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Robot Atölyesi</title><link rel="stylesheet" href="stil.css"></head>
+<body>
+<canvas id="sahne"></canvas>
+<header id="ust">
+  <button id="basla" class="ana"><span></span><b>Başlat</b></button>
+  <div class="takim" id="araclar"></div>
+  <div class="takim" id="gecmis"><button data-is="geri" title="Geri al (Ctrl+Z)">↶</button><button data-is="ileri" title="Yinele (Ctrl+Y)">↷</button></div>
+  <div class="bosluk"></div>
+  <div class="takim" id="dosya"><button data-is="yeni">Yeni</button><button data-is="kaydet" title="Ctrl+S">Kaydet</button><button data-is="liste">Makinelerim</button><button data-is="ornek">Örnekler</button></div>
+</header>
+<aside id="menu"></aside>
+<section id="secim" hidden></section>
+<div id="kumanda" hidden></div>
+<div id="ipucu"></div>
+<div id="tost" role="status"></div>
+<dialog id="pencere"></dialog>
+<script src="planck.min.js"></script><script src="cekirdek.js"></script><script src="ornekler.js"></script><script src="cizim.js"></script><script src="arayuz.js"></script>
+</body></html>
